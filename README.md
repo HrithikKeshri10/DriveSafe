@@ -109,9 +109,10 @@ sensitivity changes (**Lenient** ×1.25, **Strict** ×0.8).
 | Excessive Movement | RMS deviation of `\|a\|` over 1.2 s | `RMS > 5.0 m/s²` for 900 ms | 10 s | −2 |
 | Phone Handling | Total gyro rotation `√(α²+β²+γ²)` | `> 80 °/s` for 700 ms | 8 s | −10 |
 
-These were validated by replaying each maneuver through the detector 300 times per sensitivity:
-every burst fires its own event and nothing else, and 200 × 16 s of simulated idle cruising at
-Strict sensitivity produces **zero** false positives.
+These thresholds were tuned by hand. Each maneuver can be injected through **Simulation mode**,
+which runs the exact same `processSample` pipeline as real sensor data, so a rule can be exercised
+repeatably without driving. There is no automated test suite yet — the detector is deliberately
+isolated and React-free, which makes one straightforward to add.
 
 ## Driving score calculation
 
