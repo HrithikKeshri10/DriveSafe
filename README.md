@@ -7,7 +7,7 @@ detection pipeline, flags risky events as they happen, and scores the drive out 
 safety rating and coaching feedback.
 
 - **Repository:** https://github.com/HrithikKeshri10/DriveSafe
-- **Demo video:** _TODO — add link_
+- **Demo video:** https://drive.google.com/file/d/1uT_uUgiIoqn2nO8Z8ChDEeziylaaUN10/view?usp=sharing
 
 ## Project overview
 
